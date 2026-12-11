@@ -20,7 +20,7 @@ evidence/   Tangkapan layar bukti pengujian (EV-xx, sesuai Lampiran A laporan)
   uji-ulang-2026-12-11/   Bukti uji ulang setelah perbaikan WAN (D-10)
   _cadangan/              Versi alternatif tangkapan layar
 diagrams/   Topologi dan diagram UML
-docs/       Laporan akhir (PDF)
+docs/       Laporan akhir (PDF & docx)
 ```
 
 ## Ringkasan desain
